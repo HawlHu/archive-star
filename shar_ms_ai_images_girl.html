@@ -166,19 +166,19 @@
               <p>[A Study on Constructing Thematic Digital Image Libraries Using AI Image Generation and Web Technologies]</p>
               <p><b>摘要</b></p>
               <blockquote>
-                <p> 隨著人工智慧（AI）技術的快速發展，AI圖像生成已成為數位內容創作的重要工具。本文探討如何運用AI圖像生成技術結合現代網頁技術，建構一個主題性數位圖庫平台，提供高效且直觀的圖像展示與互動體驗。研究中設計了以JavaScript為核心的動態圖片加載機制，實現懶加載與清晰度漸進切換功能，並透過全螢幕瀏覽提升使用者體驗。此外，本文討論了平台的系統架構、性能優化策略與未來擴展方向。實驗結果顯示，本平台在圖像資源管理與展示效能上具備顯著優勢，適合應用於數位博物館、線上展覽及主題內容分享等場景。未來研究將聚焦於結合語意搜尋、自動標註及多裝置優化，持續提升平台智能化與用戶互動性。</p>
+                <p> 隨著<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">人工智慧（AI）</a>技術的快速發展，<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI圖像生成</a>已成為數位內容創作的重要工具。本文探討如何運用<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI圖像生成</a>技術結合現代網頁技術，建構一個主題性數位圖庫平台，提供高效且直觀的圖像展示與互動體驗。研究中設計了以JavaScript為核心的動態圖片加載機制，實現懶加載與清晰度漸進切換功能，並透過全螢幕瀏覽提升使用者體驗。此外，本文討論了平台的系統架構、性能優化策略與未來擴展方向。實驗結果顯示，本平台在圖像資源管理與展示效能上具備顯著優勢，適合應用於數位博物館、線上展覽及主題內容分享等場景。未來研究將聚焦於結合語意搜尋、自動標註及多裝置優化，持續提升平台智能化與用戶互動性。</p>
                 <p>&nbsp;</p>
               </blockquote>
               <p><b>Abstract</b></p>
               <blockquote>
                   <p> With the rapid development of Artificial Intelligence (AI) technologies, AI-generated images have become a crucial tool in digital content creation. This study explores the integration of AI image generation with modern web technologies to build a thematic digital image library platform that offers efficient and intuitive image display and interaction experiences. The research designs a JavaScript-based dynamic image loading mechanism implementing lazy loading and progressive clarity enhancement, along with fullscreen viewing to improve user experience. Furthermore, the paper discusses the system architecture, performance optimization strategies, and future expansion directions. Experimental results demonstrate significant advantages in image resource management and display performance, making the platform suitable for digital museums, online exhibitions, and thematic content sharing. Future work will focus on integrating semantic search, automatic annotation, and multi-device optimization to continuously enhance platform intelligence and user engagement.</p>
                   <p><b>關鍵字 (Keywords</b>)：
-                      AI圖像生成 (AI Image Generation)、數位圖庫 (Digital Image Library)、主題性圖庫 (Thematic Image Collection)、網頁技術 (Web Technologies)、延遲載入 (Lazy Loading)、全螢幕顯示 (Fullscreen Display)、Bing Image Creator、DALL·E、互動設計 (Interactive Design)、圖像資料管理 (Image Data Management)、</p>
+                      <a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI圖像生成 (AI Image Generation)</a>、數位圖庫 (Digital Image Library)、主題性圖庫 (Thematic Image Collection)、網頁技術 (Web Technologies)、延遲載入 (Lazy Loading)、全螢幕顯示 (Fullscreen Display)、Bing Image Creator、DALL·E、互動設計 (Interactive Design)、圖像資料管理 (Image Data Management)、</p>
                   <p>&nbsp;</p>
               </blockquote>
               <p><b>1. 引言</b></p>
               <blockquote>
-                <p> 數位時代下，圖像資料日益膨脹，圖像庫的建構與管理成為資訊科技重要議題。人工智慧（AI）圖像生成技術，尤其是基於深度學習的生成對抗網絡（GAN）與變分自編碼器（VAE），為數位圖像資源提供了全新來源。結合先進的網頁技術，能打造出動態、互動且高效的主題性數位圖庫，滿足多樣化應用需求。本文旨在研究並實踐以AI生成圖像與網頁技術建構女性角色圖庫為案例的數位圖庫平台，展示技術細節與應用價值。</p>
+                <p> 數位時代下，圖像資料日益膨脹，圖像庫的建構與管理成為資訊科技重要議題。<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">人工智慧（AI）圖像生成技術</a>，尤其是基於深度學習的生成對抗網絡（GAN）與變分自編碼器（VAE），為數位圖像資源提供了全新來源。結合先進的網頁技術，能打造出動態、互動且高效的主題性數位圖庫，滿足多樣化應用需求。本文旨在研究並實踐以AI生成圖像與網頁技術建構女性角色圖庫為案例的數位圖庫平台，展示技術細節與應用價值。</p>
                 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/pdhu6WYBVis?si=P2kfg_jzhP0IO-QK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
                 <p>&nbsp;</p>
                 <p>1.1 研究問題</p>
@@ -1010,9 +1010,10 @@
 `.trim().split('\n');
 
     const htmlLines = ids.map(id =>
-      `<img alt='AI圖像生成(`+`https://php7tools.jplopsoft.idv.tw/p7t_cdn_imgs_using_ai_image_${id}.jpg`+`)本研究中所使用之示範圖片主要來自於Google、Facebook及其他公開授權的圖像庫，這些圖像皆依相關平台之使用條款與授權規範取得。本研究僅用於學術探討與技術展示，並非商業用途。對於圖片的版權及所有權，均屬原始授權方所有，本文作者不擁有該等圖像之任何權利。' title='AI圖像生成(`+`https://php7tools.jplopsoft.idv.tw/p7t_cdn_imgs_using_ai_image_${id}.jpg`+`)本研究中所使用之示範圖片主要來自於Google、Facebook及其他公開授權的圖像庫，這些圖像皆依相關平台之使用條款與授權規範取得。本研究僅用於學術探討與技術展示，並非商業用途。對於圖片的版權及所有權，均屬原始授權方所有，本文作者不擁有該等圖像之任何權利。' src="https://php7tools.jplopsoft.idv.tw/p7t_cdn_imgs_using_ai_image_${id}.jpg" loading="lazy" fetchpriority="low" onclick="showFullscreen(this.src)">`
+      `<img alt='AI圖像生成(`+`https://www.jplopsoft.idv.tw/ai_jpegs/jpegs/${id}.jpg`+`)本研究中所使用之示範圖片主要來自於Google、Facebook及其他公開授權的圖像庫，這些圖像皆依相關平台之使用條款與授權規範取得。本研究僅用於學術探討與技術展示，並非商業用途。對於圖片的版權及所有權，均屬原始授權方所有，本文作者不擁有該等圖像之任何權利。' title='AI圖像生成(`+`https://www.jplopsoft.idv.tw/ai_jpegs/jpegs/${id}.jpg`+`)本研究中所使用之示範圖片主要來自於Google、Facebook及其他公開授權的圖像庫，這些圖像皆依相關平台之使用條款與授權規範取得。本研究僅用於學術探討與技術展示，並非商業用途。對於圖片的版權及所有權，均屬原始授權方所有，本文作者不擁有該等圖像之任何權利。' src="https://www.jplopsoft.idv.tw/ai_jpegs/jpegs/${id}.jpg" loading="lazy" fetchpriority="low" onclick="showFullscreen(this.src)">`
     );
-
+	//https://www.jplopsoft.idv.tw/ai_jpegs/jpegs/${id}.jpg
+	//https://php7tools.jplopsoft.idv.tw/p7t_cdn_imgs_using_ai_image_${id}.jpg
     document.write(htmlLines.join('\n'));
   </script>
 </div>
@@ -1055,7 +1056,7 @@
                 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/hJ7Rg1821Q0?si=aafJqfHu7nqD5DVm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
                 <p>&nbsp;</p>
                 <p>4.4 適用環境與技術相容性說明</p>
-                <p> 本研究所開發之數位圖庫平台，基於現代前端網頁技術，主要採用 HTML5、CSS3 及 JavaScript 實作。圖片懶載入功能透過 HTML5 的 loading=&quot;lazy&quot; 屬性實現，兼容主流現代瀏覽器，包括 Google Chrome、Mozilla Firefox、Microsoft Edge 及 Safari 等。CSS 濾鏡與過渡效果在各大瀏覽器上均獲得良好支持，能達成滑鼠懸停時清晰圖片顯示的視覺效果。</p>
+                <p> 本研究所開發之<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">數位圖庫平台</a>，基於現代前端網頁技術，主要採用 HTML5、CSS3 及 JavaScript 實作。圖片懶載入功能透過 HTML5 的 loading=&quot;lazy&quot; 屬性實現，兼容主流現代瀏覽器，包括 Google Chrome、Mozilla Firefox、Microsoft Edge 及 Safari 等。CSS 濾鏡與過渡效果在各大瀏覽器上均獲得良好支持，能達成滑鼠懸停時清晰圖片顯示的視覺效果。</p>
                 <p>全螢幕預覽功能透過 JavaScript 事件監聽與動態 DOM 操作實現，適用於桌面與行動裝置瀏覽器，確保使用者能在多種裝置與解析度下獲得流暢體驗。圖片資源則透過標準 HTTP/HTTPS 協議提供，並採用現代瀏覽器支援的快取機制（如 Cache-Control）以提升載入效率。</p>
                 <p>本系統建議使用者搭配具備硬體加速與最新版本瀏覽器之設備，以充分發揮平台功能與效能。對於不支援 HTML5 懶載入或 CSS 濾鏡的瀏覽器，系統仍可正常顯示圖片，但可能失去部分優化視覺效果與載入效率。</p>
                 <p>4.5 免責聲明  </p>
@@ -1070,7 +1071,7 @@
                 <p> 5.1 應用前景</p>
                 <p> 隨著人工智慧技術的成熟，AI圖像生成工具如 DALL·E、Stable Diffusion、Midjourney 等不斷演進，結合網頁前端技術（HTML5、JavaScript、CSS3）建構主題性圖庫平台，不僅可大幅降低圖像素材建置成本，亦能快速依主題、情境生成內容，應用潛力極具前景：</p>
                 <p>5.1.1 數位藝術創作平台<br>
-                  AI圖像生成可協助數位藝術家產出草圖或靈感，主題性圖庫平台可作為創作共享與展示平台，吸引設計師、攝影師參與。</p>
+                  <a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI圖像生成</a>可協助數位藝術家產出草圖或靈感，主題性圖庫平台可作為創作共享與展示平台，吸引設計師、攝影師參與。</p>
                 <p>5.1.2 教育與訓練資源庫<br>
                   針對特定主題（如歷史人物、地理風貌、角色設計等）建立圖像庫，有助於學習過程視覺化，提升學習效率與互動性。</p>
                 <p>5.1.3 社群與內容創作支援<br>
@@ -1096,7 +1097,7 @@
               </blockquote>
               <p><b>6. 結論</b></p>
               <blockquote>
-                <p> 本文探討了以AI生成圖像與現代網頁技術建構主題性數位圖庫的可行性與實作細節，透過女性角色圖像為例，展示了動態生成、延遲載入、模糊預覽與全螢幕交互的實務應用。結果證明該方法具備良好效能與使用體驗，對數位媒體管理及展示具參考價值。</p>
+                <p> 本文探討了以<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI生成圖像</a>與現代網頁技術建構主題性數位圖庫的可行性與實作細節，透過女性角色圖像為例，展示了動態生成、延遲載入、模糊預覽與全螢幕交互的實務應用。結果證明該方法具備良好效能與使用體驗，對數位媒體管理及展示具參考價值。</p>
               <p>6.1 研究貢獻</p>
               <p> 6.1.1 結合AI圖像生成與數位圖庫建構<br>
                           本研究成功將先進的AI圖像生成技術（如DALL·E與Bing Image Creator）整合到主題性數位圖庫平台，實現了自動化且高效率的圖像內容生產，提升圖庫的多樣性與豐富度。<br>
@@ -1110,7 +1111,7 @@
                   通過實際案例展示，證明AI圖像生成技術可有效輔助數位資產的擴充與管理，為影像資料庫和文化保存提供新思路。</p>
               <p>&nbsp;</p>
               <p>6.2 研究發現</p>
-              <p> 本研究整合AI圖像生成與前端網頁技術，實作並部署一個主題性數位圖庫平台，經過多次測試與觀察，獲得以下幾點重要發現：</p>
+              <p> 本研究整合<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI圖像生成</a>與前端網頁技術，實作並部署一個主題性數位圖庫平台，經過多次測試與觀察，獲得以下幾點重要發現：</p>
               <p>6.2.1 圖像資源可視化效率大幅提升<br>
                 透過懶加載（Lazy Loading）與動態DOM生成技術，成功減少初次頁面載入時間，使用者可快速預覽大量圖像資源而不會造成瀏覽器延遲或記憶體溢位的問題。</p>
               <p>6.2.2 使用者互動體驗顯著優化<br>
@@ -1124,7 +1125,7 @@
               <p>&nbsp;</p>
               <p>6.3 未來研究方向 </p>
               <p> 6.3.1 提升AI圖像生成技術的多樣性與真實感<br>
-                          持續追蹤與應用最新的AI生成模型，如更高解析度的DALL·E版本或其他GAN類技術，以提升圖像品質與風格多樣化，更貼近用戶需求。</p>
+                          持續追蹤與應用最新的<a href="https://www.jplopsoft.idv.tw/ai_jpegs/">AI生成模型</a>，如更高解析度的DALL·E版本或其他GAN類技術，以提升圖像品質與風格多樣化，更貼近用戶需求。</p>
               <p>6.3.2 結合語意搜尋與自動標註功能<br>
                   研究如何整合自然語言處理（NLP）技術，讓使用者能透過關鍵字或描述，快速搜尋與定位主題圖像，並自動生成圖像標註與分類。</p>
               <p>6.3.3 跨平台與多裝置最佳化展示<br>
