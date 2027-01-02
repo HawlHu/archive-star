@@ -1,6 +1,4 @@
-User-agent: *
-Disallow: /php/
-Disallow: /Templates/
-Disallow: /db/
-Disallow: /file_date/
-Disallow: /openapi/
+User-Agent: *
+Crawl-delay: 15
+
+Sitemap: https://jplop.netlify.app/sitemap.xml
